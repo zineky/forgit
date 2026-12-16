@@ -1,0 +1,5 @@
+streamlit
+pandapower
+pymoo
+numpy
+matplotlib
